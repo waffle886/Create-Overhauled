@@ -22,8 +22,9 @@ Q: Does it support multiplayer?
 A: Yes it has a fully ready version for the best experience and barley any crashes. To host it 1. Download the [zip](https://github.com/waffle886/Create-Overhauled/Server/Create-overhalued-server.zip)
 
 2. Extract it in a folder you want
-3. Do ./run.bat on windows or ./run.sh on linux
-4. Now to connect you will need to use Port forwarding or a service like playit.gg
+3. Do ./run.bat on windows or on linux do chmod +x run.sh and then do ./run.sh
+4. Stop the server and edit server.properties and set allow_flight from false to true
+5. Now to connect you will need to use Port forwarding or a service like playit.gg
 
 
 Q:How much ram does it need
